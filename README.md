@@ -1,4 +1,13 @@
-# Research kit: testing a SaaS onboarding email writing service
+# Research Kit — Testing a SaaS Onboarding Email Service
+
+**Free to use — start with [`research-kit-template.md`](research-kit-template.md) in this repository.**
+Tool page: https://matya1406-coder.github.io/free-tools/research-kit-testing-a-saas-onboarding-e-3/ · Arabic: https://matya1406-coder.github.io/free-tools/ar/research-kit-testing-a-saas-onboarding-e-3/
+More free files: https://matya1406-coder.github.io/free-tools/smart-office/ · New free files first on Telegram: https://t.me/maktabak_alzaki
+
+> ملف مجاني جاهز للاستخدام داخل هذا المشروع، وملفات مجانية أكثر في
+> مكتبة مكتبك الذكي وقناة التيليجرام أعلاه.
+
+---
 
 ## Assumptions and scope
 
